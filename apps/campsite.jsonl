@@ -1,6 +1,6 @@
 // A campsite in a clearing on a moonlit night: a crackling fire, a tent, supplies and fireflies.
 ["AppConfig",{"name":"Campsite"}]
-["GraphicsConfig",{"shadows":{"map_size":2048},"anti_aliasing":{"mode":"taa"},"exposure":{"auto":true,"auto_max_ev":24.0,"auto_highlight_ev":1.0,"auto_night_ev":-3.0,"night_vision":1.0},"bloom":{"intensity":0.35,"threshold":1.0}}]
+["GraphicsConfig",{"shadows":{"map_size":2048},"anti_aliasing":{"mode":"taa"},"exposure":{"ev":2.47,"auto":true,"auto_max_ev":24.0,"auto_highlight_ev":1.0,"auto_night_ev":-3.0,"night_vision":1.0},"bloom":{"intensity":0.35,"threshold":1.0},"relevance":{"min_bounce_light":0.111}}]
 ["Include",{"path":"materials/surfaces.jsonl"}]
 ["Include",{"path":"props/outdoor.jsonl"}]
 ["Include",{"path":"props/storage.jsonl"}]
